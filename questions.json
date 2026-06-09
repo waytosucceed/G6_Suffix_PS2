@@ -1,0 +1,41 @@
+{
+  "heading": "G6_Suffix(Writing)",
+  "topics": [
+    {
+      "heading": "Suffix(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “bunch.”",
+          "text_area": "",
+          "answer": ["He gave his teacher a bunch of bright flowers on her birthday."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the proverb “beggars can’t be choosers.”",
+          "text_area": "",
+          "answer": ["I didn’t like the colour of the borrowed sweater, but beggars can’t be choosers."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the proverb “better safe than sorry.”",
+          "text_area": "",
+          "answer": ["I wore a helmet while cycling — better safe than sorry."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Every student has the power to make the world a better place. Even small ideas can inspire big changes in your school and community.</b><br>Write a short paragraph (100–130 words) about one way students can make school life happier and safer — such as showing respect, helping new students, saving water, recycling, or spreading kindness.<br>In your paragraph:<ul><li>Explain why this action is important.</li><li>Describe the problems that might happen if students ignore it.</li><li>Suggest practical ways students can work together to solve it.</li><li>Use strong and persuasive words to motivate your classmates.</li></ul>",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
